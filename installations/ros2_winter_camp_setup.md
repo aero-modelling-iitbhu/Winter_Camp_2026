@@ -286,7 +286,7 @@ Expected: Ubuntu `22.04`, ROS `humble`, `ros_gz_bridge` listed, Gazebo command a
 - [ ] **D:** ROS receives Gazebo's `/clock` messages
 - [ ] Workspace builds successfully
 
-**For submission:** Keep a screenshot of the successful ROS talker/listener, Gazebo window, and `/clock` message. Submit only through the Winter Camp website/Google Form when the task opens; **do not share passwords, tokens, or personal system information**.
+
 
 ## 8. Troubleshooting — read before asking for help
 
