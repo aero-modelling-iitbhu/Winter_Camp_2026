@@ -21,7 +21,7 @@ Welcome to **Week 1: CAD** of the Aeromodelling Club Winter Camp!
 4. Run the installer and complete the setup using the license/access instructions provided by the club.
 5. Open **SolidWorks**. Create a **New → Part** document to check that it launches successfully.
 
-
+**Note:** The shared folder also mentions Ansys. **You do not need to install Ansys for this CAD setup.**
 
 ### If SolidWorks doesn't work
 
@@ -34,11 +34,23 @@ Welcome to **Week 1: CAD** of the Aeromodelling Club Winter Camp!
 
 **Do not install Fusion 360 if SolidWorks is already working.** Use this section only if SolidWorks is unavailable, fails to install, or cannot run (including on macOS).
 
-1. Visit [Autodesk Education](https://www.autodesk.com/education/edu-software/overview) and check your eligibility for educational access.
-2. Sign in or create an Autodesk account, then follow Autodesk's current instructions to access Fusion.
-3. Download the installer for **Windows** or **macOS** from Autodesk's official website.
-4. Install the software and open **Autodesk Fusion**.
-5. Sign in and create a **New Design** to verify that it works.
+### 1. Get free educational access
+
+1. Visit the [Autodesk Education Portal](https://www.autodesk.com/education/edu-software/overview).
+2. Sign in or create an Autodesk account. Select the **Student** option and complete the educational eligibility verification.
+
+### 2. Watch the installation tutorial
+
+**[Watch: Autodesk Fusion 2026 — Installation and Setup (YouTube)](https://www.youtube.com/watch?v=TTGVCk_Zd50)**
+
+Follow the tutorial for account creation, educational access, downloading, installation and initial setup. Although the tutorial is titled for educators, select **Student** when applying for educational access.
+
+### 3. Download and install Fusion
+
+1. Download the official installer for **Windows** or **macOS** after obtaining access.
+2. Run the installer and follow the on-screen instructions.
+3. Open Autodesk Fusion and sign in with your verified Autodesk account.
+4. Confirm that your educational access is active and create a **New Design** in the Design workspace.
 
 **Windows:** Run the official installer and follow its prompts.
 
@@ -71,4 +83,4 @@ If installation fails, share the following with the camp coordinators:
 
 ---
 
-
+*Coordinator note (remove before publishing): Verify that the IIT BHU SharePoint links still work, the SolidWorks license is authorized for participants, and the tutorial matches the distributed installer. Confirm the supported Windows/macOS versions and hardware requirements against the current vendor pages before adding fixed specifications.*
