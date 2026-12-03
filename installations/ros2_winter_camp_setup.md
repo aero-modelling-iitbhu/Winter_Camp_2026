@@ -17,6 +17,8 @@
 
 **Important compatibility note:** Humble's default Gazebo integration targets **Gazebo Fortress**, not Harmonic. This camp deliberately uses **Gazebo Harmonic**, so we install the special `ros-humble-ros-gzharmonic` package from the Gazebo repository. **Do not install** `ros-humble-ros-gz`, `ros-humble-gazebo-ros`, or Gazebo Classic for this guide. If you already have another Gazebo installation, ask a mentor before changing packages.
 
+> **Apple Silicon Mac users (M1/M2/M3/M4):** Ubuntu, ROS 2 and Gazebo Harmonic all install normally on your Mac (Steps 1–4). Only the ROS–Gazebo bridge package (`ros-humble-ros-gzharmonic`) is not published for ARM64, so in Step 5 you **build the bridge from source** using **Step 5.1b** instead of Step 5.1. It takes about 30–60 minutes, mostly waiting.
+
 ### Before starting: checklist
 
 - [ ] Laptop plugged into power, reliable Wi-Fi, and administrator (`sudo`) access
@@ -45,16 +47,25 @@ A Linux VM may work; use an **Ubuntu 22.04 amd64** image and a virtualization ap
 
 Use a VM application such as [UTM](https://mac.getutm.app/) with an **Ubuntu 22.04 ARM64** image. **Do not use the amd64 ISO.** Obtain an appropriate ARM64 Ubuntu 22.04 image from the [Ubuntu Jammy ARM64 image archive](https://cdimage.ubuntu.com/releases/22.04/release/), following UTM's documentation. Apple Silicon users should **confirm with a mentor that their Ubuntu ARM64 VM and Gazebo graphics work before proceeding**: the software architecture and graphics behavior differ from standard x86_64 laptops. We do not promise identical GUI performance on all Macs.
 
+**VM settings for Apple Silicon:** give the VM **at least 6 GB of RAM (8 GB if your Mac has 16 GB or more)**, **4 CPU cores** and **at least 60 GB of disk**. Building the bridge in Step 5.1b needs the extra memory. Follow every step as written, except that in **Step 5 you use Step 5.1b** instead of Step 5.1.
+
 ### Checkpoint A — confirm your Ubuntu version and architecture
 
-Open **Terminal** in Ubuntu and run:
+Open **Terminal** in Ubuntu and paste this whole line, then press **Enter**:
 
 ```bash
-lsb_release -a
+. /etc/os-release; echo "Your system: $PRETTY_NAME ($VERSION_CODENAME)"; if [ "$VERSION_CODENAME" = "jammy" ]; then echo "✅ CORRECT: Ubuntu 22.04 — you can continue with the ROS 2 guide."; else echo "❌ WRONG UBUNTU VERSION: the camp needs Ubuntu 22.04 (jammy). ROS 2 Humble cannot be installed on $VERSION_CODENAME. Reinstall Ubuntu using the 22.04 ISO from releases.ubuntu.com/22.04"; fi
+```
+
+**Continue only if it prints ✅ CORRECT.** If it prints ❌ (for example `resolute` = Ubuntu 26.04, or `noble` = Ubuntu 24.04), **stop**: nothing in this guide will install. Reinstall Ubuntu with the 22.04 ISO.
+
+Then check your processor type:
+
+```bash
 uname -m
 ```
 
-You should see **Ubuntu 22.04** / **jammy**. `uname -m` should show `x86_64` (most Windows/Intel laptops) or `aarch64` (ARM64). If you see a different Ubuntu version, **stop here** and contact a mentor.
+`x86_64` = most Windows and Intel laptops. `aarch64` = ARM64 (Apple Silicon Macs); see the Apple Silicon note in Section 0.
 
 ## 2. Prepare Ubuntu
 
@@ -94,11 +105,11 @@ sudo apt update
 ROS 2 uses a software repository (a trusted catalog of installable packages). The official `ros2-apt-source` package configures the repository and signing keys.
 
 ```bash
-export ROS_APT_SOURCE_VERSION=$(curl -s https://api.github.com/repos/ros-infrastructure/ros-apt-source/releases/latest | grep -F 'tag_name' | awk -F'"' '{print $4}')
+export ROS_APT_SOURCE_VERSION=$(curl -fsSL -o /dev/null -w '%{url_effective}' https://github.com/ros-infrastructure/ros-apt-source/releases/latest | awk -F/ '{print $NF}')
 echo "$ROS_APT_SOURCE_VERSION"
 ```
 
-The second command must print a release version. **If it prints nothing, stop and ask a mentor** (network or GitHub access may be blocked).
+The second command must print a release version (something like `1.3.0`). **If it prints nothing, stop and ask a mentor** (the network may be blocking GitHub).
 
 ```bash
 curl -fL -o /tmp/ros2-apt-source.deb "https://github.com/ros-infrastructure/ros-apt-source/releases/download/${ROS_APT_SOURCE_VERSION}/ros2-apt-source_${ROS_APT_SOURCE_VERSION}.$(. /etc/os-release && echo ${UBUNTU_CODENAME:-${VERSION_CODENAME}})_all.deb"
@@ -114,7 +125,18 @@ sudo apt update
 sudo apt install -y ros-humble-desktop ros-dev-tools python3-colcon-common-extensions
 ```
 
-`ros-humble-desktop` includes ROS 2, RViz, and common examples. The command may download many packages; wait until the Terminal prompt returns.
+`ros-humble-desktop` includes ROS 2, RViz, and common examples. `ros-dev-tools` adds the build tools (including colcon and rosdep). The command may download many packages; wait until the Terminal prompt returns.
+
+### 3.2b Set up rosdep
+
+`rosdep` automatically installs the libraries a ROS package needs. You will use it when building task code.
+
+```bash
+sudo rosdep init
+rosdep update
+```
+
+**Expected:** `rosdep update` finishes with a summary of updated sources. If `sudo rosdep init` says the *default sources list file already exists*, that is fine; just run `rosdep update`. Do **not** run `rosdep update` with `sudo`.
 
 ### 3.3 Make ROS available in new terminals
 
@@ -191,7 +213,9 @@ If the window is blank, crashes, or is very slow in a VM, see **Troubleshooting*
 
 ROS and Gazebo have different messaging systems. A **bridge** forwards selected messages between them.
 
-### 5.1 Install the Harmonic-specific bridge
+### 5.1 Install the Harmonic-specific bridge (Windows/Intel laptops: `x86_64`)
+
+> **Apple Silicon Mac (`uname -m` shows `aarch64`)? Skip this step and follow Step 5.1b.**
 
 ```bash
 sudo apt update
@@ -199,6 +223,43 @@ sudo apt install -y ros-humble-ros-gzharmonic
 ```
 
 **Why this package?** The default Humble integration is for Gazebo Fortress. The Harmonic-specific package is provided through the Gazebo repository and may conflict with default Fortress integrations. If `apt` proposes **removing ROS desktop, Gazebo, or many unrelated packages**, answer **N** and ask a mentor. Do not blindly approve unexpected package removals.
+
+### 5.1b Apple Silicon Macs only: build the bridge from source
+
+Use this step **only** if `uname -m` shows `aarch64`. The ready-made bridge package does not exist for ARM64, so you download the bridge's source code and compile it for your Mac. This is the official build method from the [`ros_gz` repository](https://github.com/gazebosim/ros_gz/tree/humble).
+
+**1. Download the source code and install its dependencies:**
+
+```bash
+source /opt/ros/humble/setup.bash
+export GZ_VERSION=harmonic
+mkdir -p ~/ros_gz_ws/src
+cd ~/ros_gz_ws/src
+git clone https://github.com/gazebosim/ros_gz.git -b humble
+cd ~/ros_gz_ws
+rosdep update
+rosdep install -r --from-paths src -i -y --rosdistro humble
+```
+
+`export GZ_VERSION=harmonic` tells the build to use Gazebo Harmonic. It **must** be run in the same terminal **before** `rosdep install`. If `rosdep install` offers to install any `ignition-fortress` or `ros-humble-ros-gz` packages, answer **N**: it means `GZ_VERSION` was not set.
+
+**2. Build it (30–60 minutes):**
+
+```bash
+export MAKEFLAGS="-j 1"
+colcon build --packages-up-to ros_gz_bridge ros_gz_sim ros_gz_image --parallel-workers 1 --executor sequential --cmake-args -DBUILD_TESTING=OFF
+```
+
+These settings build one file at a time, so the VM does not run out of memory. **Expected:** the build ends with `Summary: ... packages finished` and no failed packages. Do not close the terminal while it is running.
+
+**3. Load the bridge in every new terminal:**
+
+```bash
+grep -qxF 'source ~/ros_gz_ws/install/setup.bash' ~/.bashrc || echo 'source ~/ros_gz_ws/install/setup.bash' >> ~/.bashrc
+source ~/ros_gz_ws/install/setup.bash
+```
+
+Now continue with Step 5.2 like everyone else.
 
 ### 5.2 Verify the bridge package exists
 
@@ -278,7 +339,7 @@ colcon --help
 
 Expected: Ubuntu `22.04`, ROS `humble`, `ros_gz_bridge` listed, Gazebo command available, and colcon responding. The `--help` commands print usage information; they do not launch a simulation.
 
-**You are ready for Week 2 if all four functional checkpoints pass:**
+**You are ready for Week 2 if every item below is ticked:**
 
 - [ ] **A:** Ubuntu 22.04 detected
 - [ ] **B:** ROS talker/listener communicate
@@ -292,9 +353,15 @@ Expected: Ubuntu `22.04`, ROS `humble`, `ros_gz_bridge` listed, Gazebo command a
 
 | Symptom | What to check |
 | --- | --- |
+| `sudo apt update` lines mention `resolute` or `noble` | You are on Ubuntu 26.04 or 24.04, not 22.04. Run the Checkpoint A command; reinstall Ubuntu 22.04 |
+| `echo "$ROS_APT_SOURCE_VERSION"` prints nothing | GitHub could not be reached. Check your internet (try another network or a phone hotspot), then repeat Step 3.1 |
 | `ros2: command not found` | Run `source /opt/ros/humble/setup.bash`; confirm ROS installation finished |
 | `Unable to locate package ros-humble-desktop` | Check Ubuntu is **22.04**, internet works, and Step 3.1 completed successfully |
-| `Unable to locate package ros-humble-ros-gzharmonic` | Check Gazebo repository was added in Step 4.1 and `sudo apt update` completed; contact a mentor rather than substituting `ros-humble-ros-gz` |
+| `Unable to locate package ros-humble-ros-gzharmonic` | Check Ubuntu is **22.04** (Checkpoint A), the Gazebo repository was added in Step 4.1, and `sudo apt update` completed. On an **Apple Silicon Mac** (`uname -m` shows `aarch64`) this package does not exist: use **Step 5.1b** instead. Never substitute `ros-humble-ros-gz` |
+| Step 5.1b: `c++: fatal error: Killed signal terminated program cc1plus` | The VM ran out of memory. Shut down the VM, increase its RAM in UTM (at least 6–8 GB), start it again, then re-run the `export MAKEFLAGS` and `colcon build` lines from Step 5.1b |
+| Step 5.1b: `rosdep install` wants to install `ignition-fortress` or `ros-humble-ros-gz` | Answer **N**. Run `export GZ_VERSION=harmonic` in the same terminal, then run the `rosdep install` line again |
+| Step 5.1b: `ros2 pkg list` does not show `ros_gz_bridge` | Run `source ~/ros_gz_ws/install/setup.bash`, or open a new terminal; check the build ended with no failed packages |
+| `rosdep update` permission errors | You may have run it with `sudo`. Run `sudo rosdep fix-permissions`, then `rosdep update` without `sudo` |
 | `gz: command not found` | Confirm `sudo apt install gz-harmonic` succeeded |
 | Gazebo black/blank window or graphics crash | Update graphics drivers; if in a VM, check graphics acceleration settings. Ask a mentor before trying software rendering |
 | `colcon: command not found` | Run `sudo apt install python3-colcon-common-extensions` |
