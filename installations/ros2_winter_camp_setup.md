@@ -268,7 +268,7 @@ ros2 pkg list | grep ros_gz
 ros2 run ros_gz_bridge parameter_bridge --help
 ```
 
-**Expected:** Packages including `ros_gz_bridge` appear, and the second command displays usage/help information. If the bridge command exits with an error, share the exact message with a mentor.
+**Expected:** Packages including `ros_gz_bridge` appear, and the second command displays usage/help information. It is **normal** for this command to end with `[ros2run]: Process exited with failure 255`. If you can see the usage text above that line, the check has **passed**. If the usage text does not appear, share the exact message with a mentor.
 
 ### Checkpoint D — test ROS–Gazebo messages
 
