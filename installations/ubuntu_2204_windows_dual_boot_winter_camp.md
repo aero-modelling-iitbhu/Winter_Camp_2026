@@ -87,12 +87,13 @@ Windows 11 (and some Windows 10 devices) may use **BitLocker** or **Device Encry
 1. In Windows, search for **Manage BitLocker**, or go to **Settings → Privacy & security → Device encryption** (the exact screen depends on your edition).
 2. Check the encryption status for the Windows drive.
 3. **If encryption is enabled, locate and safely save your recovery key before doing anything else.** For personal Microsoft accounts, see [Find your BitLocker recovery key](https://support.microsoft.com/windows/find-your-bitlocker-recovery-key-6b71ad27-0b89-49c0-9b5e-3b6d5b5f0b36). Organizational devices may have keys held by IT.
-4. **Do not proceed with partitioning until the encryption situation is resolved.** Depending on your device and installer, you may need to turn off/decrypt BitLocker before installing Ubuntu. Decryption can take time. Follow the installer warning and consult a mentor; merely suspending protection is not always enough for installation.
-5. If you cannot obtain the recovery key, **stop**.
+4. **If encryption is enabled, turn it off before partitioning.** Only after the key is saved: in **Settings → Privacy & security → Device encryption**, switch it **Off**, or in **Manage BitLocker** choose **Turn off BitLocker**. Suspending protection is **not** enough.
+5. **Wait for decryption to finish.** It can take from a few minutes to a few hours, so keep the charger connected. To check, open **PowerShell as administrator** and run `manage-bde -status C:`. Continue only when it shows **Fully Decrypted**.
+6. If you cannot obtain the recovery key, or cannot turn encryption off (common on college or work laptops), **stop** and ask a mentor.
 
 > **Never share your recovery key in a public form, GitHub issue, or club chat.** A mentor can help without needing the key itself.
 
-**Checkpoint:** You know whether encryption is enabled, have securely saved the recovery key if applicable, and have resolved any encryption-related installation blockers.
+**Checkpoint:** Either encryption was never enabled, or you saved your recovery key, turned encryption off and `manage-bde -status C:` shows **Fully Decrypted**. You can turn it back on after both Windows and Ubuntu start correctly.
 
 ## 4. Make space for Ubuntu from inside Windows
 
@@ -142,6 +143,17 @@ We recommend **Rufus** for Windows.
 7. Click **Start**, read the warnings and confirm only after checking the correct USB is selected. If Rufus asks about ISO mode versus DD mode, try its recommended/default ISO mode first.
 8. Wait until Rufus says **READY**, then safely eject the USB.
 
+### If Rufus says “Revoked UEFI bootloader detected”
+
+This is a **warning, not an error**, and you can see it with the official Ubuntu 22.04.5 ISO. It means a fully updated laptop with Secure Boot on may show **“Security Violation”** when starting from the USB.
+
+1. Make sure your ISO came from the [official release page](https://releases.ubuntu.com/22.04/) and that its checksum matches (Step 5). If it does not match, delete it and download again.
+2. Click **OK** and continue creating the USB.
+3. Only if **“Security Violation”** appears when you boot the USB: turn **Secure Boot off** in the BIOS/UEFI settings and try again. Save your BitLocker recovery key first.
+4. After installing, run `sudo apt update && sudo apt upgrade` in Ubuntu, then try turning Secure Boot back on. If Ubuntu no longer starts, turn it off again.
+
+Do **not** switch to Ubuntu 24.04 to avoid this warning: the camp needs 22.04.
+
 **Checkpoint:** You have a bootable Ubuntu installer USB.
 
 ## 7. Prepare Windows for reboot
@@ -160,7 +172,7 @@ If you cannot find the setting, ask a mentor; it may already be disabled.
 
 ### 7.2 Understand Secure Boot and storage-controller settings
 
-- **Do not disable Secure Boot by default.** Ubuntu 22.04 normally supports UEFI Secure Boot; special third-party drivers may require additional steps.
+- **Do not disable Secure Boot by default.** Ubuntu 22.04 normally supports UEFI Secure Boot; special third-party drivers may require additional steps. If you see “Security Violation” when booting the USB, follow the note at the end of Step 6.
 - **Do not change SATA mode, Intel RST/RAID, or VMD settings blindly.** Changing them can prevent Windows from booting. If the Ubuntu installer cannot see your internal disk or warns about Intel RST, **stop and contact a mentor**. The fix is device-specific and may require preparing Windows first.
 
 ### 7.3 Shut down Windows fully
@@ -270,7 +282,7 @@ This installs available updates. Wait until it finishes. Reboot if prompted.
 
 - [ ] I backed up my important Windows files and verified the backup.
 - [ ] I confirmed my laptop is x64 and uses UEFI.
-- [ ] I checked BitLocker/device encryption and secured my recovery key if applicable.
+- [ ] I checked BitLocker/device encryption, saved my recovery key, and turned encryption off (**Fully Decrypted**) before partitioning.
 - [ ] I left at least 60 GB for Ubuntu (80–100 GB preferred).
 - [ ] I installed **Ubuntu 22.04 LTS**, not a different release.
 - [ ] Ubuntu boots, Wi-Fi works, and I can open Terminal.
