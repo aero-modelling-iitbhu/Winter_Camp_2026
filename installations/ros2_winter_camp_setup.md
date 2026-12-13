@@ -33,6 +33,11 @@
 
 ### Windows laptop — choose one option
 
+> ### ⬇️ Download Ubuntu **22.04** (Intel/AMD laptops, for dual boot or a virtual machine)
+> **[Click here to download ubuntu-22.04.5-desktop-amd64.iso](https://releases.ubuntu.com/22.04/ubuntu-22.04.5-desktop-amd64.iso)** (about 4.8 GB)
+>
+> Do **not** download 24.04 or 26.04, even though Ubuntu's main website offers them first. The camp's ROS 2 Humble works only on **22.04**. Check that the file name starts with `ubuntu-22.04`.
+
 **Option A: Dual boot (best native performance).** Install Ubuntu alongside Windows, then choose the OS when your laptop starts. This changes disk partitions and boot configuration, so **back up your files**, ensure you have the Windows recovery/BitLocker key if applicable, and ask a mentor for help if you have never partitioned a disk. Follow Ubuntu's [official desktop installation tutorial](https://ubuntu.com/tutorials/install-ubuntu-desktop) and select the **Ubuntu 22.04 LTS** image specifically from [Ubuntu 22.04 releases](https://releases.ubuntu.com/22.04/). Do not erase Windows accidentally.
 
 **Option B: Virtual machine (no disk partitioning).** Use [Ubuntu's VirtualBox tutorial](https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox) and select the **Ubuntu 22.04 LTS** ISO. If your computer has enough memory, allocate **at least 4 GB RAM** (preferably 8 GB), **2–4 CPU cores**, **50 GB dynamically allocated disk**, and enable supported 3D acceleration. Gazebo may be slow or fail to display correctly in a VM; use native Ubuntu if simulation performance is inadequate.

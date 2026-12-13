@@ -6,6 +6,11 @@
 
 > **Read before beginning:** Installing a second operating system changes disk partitions and boot settings. Mistakes can cause data loss or prevent Windows from booting. **Back up your important files first.** If any screen differs from this guide, **stop and ask a club mentor** instead of guessing. Do not select any option that erases the disk.
 
+> ### ⬇️ Download Ubuntu **22.04** (Intel/AMD laptops)
+> **[Click here to download ubuntu-22.04.5-desktop-amd64.iso](https://releases.ubuntu.com/22.04/ubuntu-22.04.5-desktop-amd64.iso)** (about 4.8 GB)
+>
+> Do **not** download 24.04 or 26.04, even though Ubuntu's main website offers them first. The camp's ROS 2 Humble works only on **22.04**. Check that the file name starts with `ubuntu-22.04`.
+
 ## Choose how you want to follow this guide
 
 **Option A — Watch a video while following the written checkpoints.**
@@ -117,8 +122,8 @@ If Windows cannot shrink enough, do **not** delete recovery partitions or use ra
 
 Use **Ubuntu 22.04 LTS (Jammy Jellyfish), Desktop, AMD64/x86-64** — not Ubuntu 24.04, 26.04, or ARM64.
 
-1. Open the [official Ubuntu 22.04 release directory](https://releases.ubuntu.com/22.04/).
-2. Download the latest available **22.04.x desktop AMD64 ISO** (filename similar to `ubuntu-22.04.x-desktop-amd64.iso`). The exact point-release number can change.
+1. Download the ISO with this direct link: **[ubuntu-22.04.5-desktop-amd64.iso](https://releases.ubuntu.com/22.04/ubuntu-22.04.5-desktop-amd64.iso)**.
+2. If the link stops working, open the [official Ubuntu 22.04 release page](https://releases.ubuntu.com/22.04/) and choose the **desktop AMD64** ISO whose name starts with `ubuntu-22.04`.
 3. Wait for the download to finish completely. The ISO is several gigabytes.
 4. **Recommended integrity check:** On the release page, obtain the official `SHA256SUMS` file. In PowerShell, run:
 
