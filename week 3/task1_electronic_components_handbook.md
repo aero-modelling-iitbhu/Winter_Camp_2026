@@ -1,17 +1,16 @@
-# 🚁 AMC Winter Camp 2026 · Week 3: Electronic Components
+# AMC Winter Camp 2026 · Week 3: Electronic Components
 
-## 🎯 Task 1: Beginner Learning Handbook
+## Task 1: Beginner Learning Handbook
 
 > **Understand the parts. Learn how they work together. Check your understanding.**
 
 *This is a reader-friendly Markdown version of the handbook PDF. The explanations and quiz questions are the same as in the PDF, with the layout changed to be easier to scan.*
 
-### 🧭 How to use this handbook
+### How to use this handbook
 
-1. 📖 **Read** each topic in order. Focus on what the component does, what it connects to and the terms used to describe it.
-2. ✍️ **Try** the five *Check Yourself* questions after each topic **without looking back**.
-3. ✅ **Check** your answers in the answer key at the end.
-4. 📝 **Fill in** the scoreboard so you can see which topics to read again.
+1. **Read** each topic in order. Focus on what the component does, what it connects to and the terms used to describe it.
+2. **Try** the five *Check Yourself* questions after each topic **without looking back**.
+3. **Check** your answers in the answer key at the end.
 
 ![How a multirotor drone system works: Transmitter, Receiver, Flight controller, ESCs, Brushless motors, Propellers, Battery + power and GPS / compass, joined by arrows](images/t1_system_flow.png)
 
@@ -19,31 +18,31 @@
 
 <a id="contents"></a>
 
-## 🗂️ Contents
+## Contents
 
 **Part 1: The parts of a drone**
 
 | # | Topic | | # | Topic |
 |---|---|---|---|---|
-| 1 | [🚁 Drone anatomy: the big picture](#t1) | | 2 | [🧠 Flight controller (FC)](#t2) |
-| 3 | [⚡ Electronic speed controller (ESC)](#t3) | | 4 | [🌀 Brushless motors and KV](#t4) |
-| 5 | [💨 Propellers and thrust](#t5) | | 6 | [🏗️ Frame and frame size](#t6) |
-| 7 | [🔋 LiPo batteries and cell count](#t7) | | 8 | [🔌 Power distribution and BEC](#t8) |
-| 9 | [📡 RC transmitter and receiver](#t9) | | 10 | [🛰️ GPS and magnetometer](#t10) |
-| 11 | [📹 Video transmitter (VTX) and FPV](#t11) | | 12 | [🦾 Servos](#t12) |
-| 13 | [🔗 Connectors and wiring: XT60](#t13) | | 14 | [🎛️ PID control and stabilization](#t14) |
-| 15 | [🗺️ ArduPilot and Mission Planner](#t15) | | 16 | [🛠️ System integration and troubleshooting](#t16) |
+| 1 | [Drone anatomy: the big picture](#t1) | | 2 | [Flight controller (FC)](#t2) |
+| 3 | [Electronic speed controller (ESC)](#t3) | | 4 | [Brushless motors and KV](#t4) |
+| 5 | [Propellers and thrust](#t5) | | 6 | [Frame and frame size](#t6) |
+| 7 | [LiPo batteries and cell count](#t7) | | 8 | [Power distribution and BEC](#t8) |
+| 9 | [RC transmitter and receiver](#t9) | | 10 | [GPS and magnetometer](#t10) |
+| 11 | [Video transmitter (VTX) and FPV](#t11) | | 12 | [Servos](#t12) |
+| 13 | [Connectors and wiring: XT60](#t13) | | 14 | [PID control and stabilization](#t14) |
+| 15 | [ArduPilot and Mission Planner](#t15) | | 16 | [System integration and troubleshooting](#t16) |
 
-**Part 2: Types of drones and aircraft** · [🚁 Overview](#part2) · [4️⃣ Quadcopter](#d1) · [6️⃣ Hexacopter](#d2) · [🛫 Hybrid VTOL](#d3) · [🥽 FPV](#d4)
+**Part 2: Types of drones and aircraft** · [Overview](#part2) · [Quadcopter](#d1) · [Hexacopter](#d2) · [Hybrid VTOL](#d3) · [FPV](#d4)
 
-**At the end:** [✅ Answer key](#answers-topics) · [✅ Answer key (drone types)](#answers-drones) · [📚 Glossary](#glossary) · [📝 Scoreboard](#scoreboard)
+**At the end:** [Answer key](#answers-topics) · [Answer key (drone types)](#answers-drones) · [Glossary](#glossary)
 
 ---
 
 <a id="t1"></a>
-## 🚁 1. Drone anatomy: the big picture
+## 1. Drone anatomy: the big picture
 
-### 📖 What you need to know
+### What you need to know
 
 > **A multirotor drone flies by spinning propellers that accelerate air downward.**
 
@@ -54,9 +53,9 @@
 - Motors spin the propellers, while the frame supports and protects the parts.
 - A receiver passes radio commands from the pilot's transmitter to the FC.
 
-🔑 **Key terms:** `multirotor` `thrust` `payload` `power distribution`
+**Key terms:** `multirotor` `thrust` `payload` `power distribution`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -95,17 +94,17 @@
 - **C.** It only affects appearance
 - **D.** It makes the drone lighter automatically
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t2"></a>
-## 🧠 2. Flight controller (FC)
+## 2. Flight controller (FC)
 
 ![Flight controller inputs and outputs: gyroscope/accelerometer, receiver/pilot commands and GPS/compass go in, ESC/motor outputs come out](images/t1_flight_controller.png)
 
-### 📖 What you need to know
+### What you need to know
 
 > **The flight controller is the onboard computer that coordinates the drone.**
 
@@ -116,9 +115,9 @@
 - The FC is usually mounted securely near the centre, following the manufacturer's orientation instructions.
 - It does not create thrust itself.
 
-🔑 **Key terms:** `firmware` `IMU` `gyroscope` `accelerometer` `stabilization` `sensor fusion`
+**Key terms:** `firmware` `IMU` `gyroscope` `accelerometer` `stabilization` `sensor fusion`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -157,15 +156,15 @@
 - **C.** The FC is the frame
 - **D.** The FC transmits FPV video
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t3"></a>
-## ⚡ 3. Electronic speed controller (ESC)
+## 3. Electronic speed controller (ESC)
 
-### 📖 What you need to know
+### What you need to know
 
 > **An ESC controls the speed of a brushless motor.**
 
@@ -175,9 +174,9 @@
 - Excess current or poor cooling can cause overheating and failure.
 - Some ESCs include a BEC, but not all do.
 
-🔑 **Key terms:** `ESC` `amperes (A)` `current rating` `4-in-1 ESC` `commutation`
+**Key terms:** `ESC` `amperes (A)` `current rating` `4-in-1 ESC` `commutation`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -216,15 +215,15 @@
 - **C.** It calibrates GPS
 - **D.** It changes propeller pitch
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t4"></a>
-## 🌀 4. Brushless motors and KV
+## 4. Brushless motors and KV
 
-### 📖 What you need to know
+### What you need to know
 
 > **Multirotor drones commonly use brushless DC (BLDC) motors.**
 
@@ -234,9 +233,9 @@
 - Actual speed depends on load, voltage, ESC limits and efficiency.
 - Motor, propeller, battery and ESC must be selected as a compatible set.
 
-🔑 **Key terms:** `BLDC` `stator` `rotor` `winding` `RPM` `KV` `torque`
+**Key terms:** `BLDC` `stator` `rotor` `winding` `RPM` `KV` `torque`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -275,15 +274,15 @@
 - **C.** Only its brand logo
 - **D.** The number of stickers
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t5"></a>
-## 💨 5. Propellers and thrust
+## 5. Propellers and thrust
 
-### 📖 What you need to know
+### What you need to know
 
 > **A propeller has shaped blades that accelerate air as they rotate, producing thrust.**
 
@@ -293,9 +292,9 @@
 - The propeller must match its motor's direction and be installed as the design specifies.
 - Damaged or unsuitable propellers can cause vibration and poor performance.
 
-🔑 **Key terms:** `thrust` `diameter` `pitch` `CW` `CCW` `airfoil`
+**Key terms:** `thrust` `diameter` `pitch` `CW` `CCW` `airfoil`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -334,17 +333,17 @@
 - **C.** It increases radio range
 - **D.** It changes motor KV
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t6"></a>
-## 🏗️ 6. Frame and frame size
+## 6. Frame and frame size
 
 ![Quadcopter top view: four motors M1 to M4 on four arms around the flight controller](images/t1_quad_top_view.png)
 
-### 📖 What you need to know
+### What you need to know
 
 > **The frame is the structural skeleton.**
 
@@ -354,9 +353,9 @@
 - A frame size may be described by the diagonal distance between opposite motor centres.
 - A 450-size frame is commonly around 450 mm by this convention; it is not the length of one arm.
 
-🔑 **Key terms:** `arm` `motor mount` `diagonal` `centre-to-centre` `payload`
+**Key terms:** `arm` `motor mount` `diagonal` `centre-to-centre` `payload`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -395,15 +394,15 @@
 - **C.** Phone model
 - **D.** Sticker count
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t7"></a>
-## 🔋 7. LiPo batteries and cell count
+## 7. LiPo batteries and cell count
 
-### 📖 What you need to know
+### What you need to know
 
 > **Lithium-polymer (LiPo) batteries can supply high current for their mass.**
 
@@ -414,9 +413,9 @@
 > [!WARNING]
 > **Safety first.** Use only the correct charger and follow manufacturer and supervisor safety rules. Never use or charge a visibly damaged pack.
 
-🔑 **Key terms:** `LiPo` `cell` `series (S)` `capacity` `mAh` `nominal voltage` `balance charging`
+**Key terms:** `LiPo` `cell` `series (S)` `capacity` `mAh` `nominal voltage` `balance charging`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -455,15 +454,15 @@
 - **C.** Puncture it
 - **D.** Short its terminals
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t8"></a>
-## 🔌 8. Power distribution and BEC
+## 8. Power distribution and BEC
 
-### 📖 What you need to know
+### What you need to know
 
 > **Battery energy must reach the ESCs and low-voltage electronics.**
 
@@ -473,9 +472,9 @@
 - Its output voltage and current capability must match the devices.
 - A BEC is not the battery.
 
-🔑 **Key terms:** `PDB` `power module` `BEC` `regulator` `input/output voltage` `current`
+**Key terms:** `PDB` `power module` `BEC` `regulator` `input/output voltage` `current`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -514,15 +513,15 @@
 - **C.** Ohms
 - **D.** RPM
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t9"></a>
-## 📡 9. RC transmitter and receiver
+## 9. RC transmitter and receiver
 
-### 📖 What you need to know
+### What you need to know
 
 > **The RC transmitter is the handheld unit used by the pilot.**
 
@@ -533,9 +532,9 @@
 - The transmitter and receiver must use compatible radio systems and be paired (bound).
 - A failsafe defines a response if the radio link is lost.
 
-🔑 **Key terms:** `transmitter` `receiver` `channel` `bind` `radio link` `failsafe`
+**Key terms:** `transmitter` `receiver` `channel` `bind` `radio link` `failsafe`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -574,15 +573,15 @@
 - **C.** North, south and altitude
 - **D.** CW, CCW and pitch
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t10"></a>
-## 🛰️ 10. GPS and magnetometer
+## 10. GPS and magnetometer
 
-### 📖 What you need to know
+### What you need to know
 
 > **A GPS/GNSS receiver estimates position and speed using navigation satellites.**
 
@@ -592,9 +591,9 @@
 - Motors, current-carrying wires and metal can disturb compass readings.
 - Correct placement and calibration matter.
 
-🔑 **Key terms:** `GPS` `GNSS` `heading` `magnetometer` `compass calibration` `RTL`
+**Key terms:** `GPS` `GNSS` `heading` `magnetometer` `compass calibration` `RTL`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -633,15 +632,15 @@
 - **C.** Its speed estimate
 - **D.** Satellite navigation data
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t11"></a>
-## 📹 11. Video transmitter (VTX) and FPV
+## 11. Video transmitter (VTX) and FPV
 
-### 📖 What you need to know
+### What you need to know
 
 > **A video transmitter sends the camera's video signal from the drone to compatible receiving equipment, such as a screen or FPV goggles.**
 
@@ -650,9 +649,9 @@
 - VTX systems use specified bands and channels and must follow local radio rules.
 - A VTX is different from an RC receiver: one carries video, the other receives pilot-control information.
 
-🔑 **Key terms:** `VTX` `FPV` `camera` `video receiver` `channel` `antenna`
+**Key terms:** `VTX` `FPV` `camera` `video receiver` `channel` `antenna`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -686,20 +685,20 @@
 
 **Q5. Which video path is correct?**
 
-- **A.** Camera → VTX → video receiver/display
-- **B.** GPS → propeller → transmitter
-- **C.** ESC → compass → camera
-- **D.** BEC → frame → satellite
+- **A.** Camera  VTX  video receiver/display
+- **B.** GPS  propeller  transmitter
+- **C.** ESC  compass  camera
+- **D.** BEC  frame  satellite
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t12"></a>
-## 🦾 12. Servos
+## 12. Servos
 
-### 📖 What you need to know
+### What you need to know
 
 > **A servo is an actuator that moves to a commanded position.**
 
@@ -708,9 +707,9 @@
 - A servo differs from a propulsion motor, which is generally controlled for continuous rotation and thrust.
 - Check the servo's voltage and current requirements.
 
-🔑 **Key terms:** `actuator` `servo horn` `position feedback` `torque`
+**Key terms:** `actuator` `servo horn` `position feedback` `torque`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -749,15 +748,15 @@
 - **C.** Contains a LiPo pack
 - **D.** Is part of the frame
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t13"></a>
-## 🔗 13. Connectors and wiring: XT60
+## 13. Connectors and wiring: XT60
 
-### 📖 What you need to know
+### What you need to know
 
 > **An XT60 is a two-pole connector commonly used for DC power connections in hobby aircraft.**
 
@@ -769,9 +768,9 @@
 > [!WARNING]
 > **Safety first.** Never allow positive and negative conductors to touch; a battery short circuit is dangerous.
 
-🔑 **Key terms:** `XT60` `polarity` `positive` `negative` `wire gauge` `resistance` `voltage drop`
+**Key terms:** `XT60` `polarity` `positive` `negative` `wire gauge` `resistance` `voltage drop`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -810,15 +809,15 @@
 - **C.** Dirty
 - **D.** Reverse polarity
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t14"></a>
-## 🎛️ 14. PID control and stabilization
+## 14. PID control and stabilization
 
-### 📖 What you need to know
+### What you need to know
 
 > **PID stands for proportional, integral and derivative.**
 
@@ -831,9 +830,9 @@
 > [!WARNING]
 > **Safety first.** Beginners should use approved defaults and supervised procedures rather than changing settings randomly.
 
-🔑 **Key terms:** `feedback` `setpoint` `measured value` `error` `P` `I` `D` `oscillation`
+**Key terms:** `feedback` `setpoint` `measured value` `error` `P` `I` `D` `oscillation`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -872,15 +871,15 @@
 - **C.** Balancing
 - **D.** Telemetry
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t15"></a>
-## 🗺️ 15. ArduPilot and Mission Planner
+## 15. ArduPilot and Mission Planner
 
-### 📖 What you need to know
+### What you need to know
 
 > **ArduPilot is open-source autopilot software for vehicle types including multirotors, planes and rovers.**
 
@@ -889,9 +888,9 @@
 - The ground-control station is software on a computer; it is not the flight controller itself.
 - Correct hardware, vehicle type and documentation are important.
 
-🔑 **Key terms:** `autopilot firmware` `GCS` `telemetry` `parameter` `mission`
+**Key terms:** `autopilot firmware` `GCS` `telemetry` `parameter` `mission`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -930,15 +929,15 @@
 - **C.** A sensor in a propeller
 - **D.** A power plug
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="t16"></a>
-## 🛠️ 16. System integration and troubleshooting
+## 16. System integration and troubleshooting
 
-### 📖 What you need to know
+### What you need to know
 
 > **All components must work together.**
 
@@ -949,9 +948,9 @@
 > [!WARNING]
 > **Safety first.** Remove propellers for appropriate bench configuration work and follow supervised pre-flight procedures.
 
-🔑 **Key terms:** `compatibility` `motor order` `rotation direction` `fault isolation` `pre-flight check`
+**Key terms:** `compatibility` `motor order` `rotation direction` `fault isolation` `pre-flight check`
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-topics).*
 
@@ -990,14 +989,14 @@
 - **C.** To change motor KV
 - **D.** To charge receiver
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="part2"></a>
 
-# 🌍 Part 2: Types of drones and aircraft
+# Part 2: Types of drones and aircraft
 
 > **There is more than one way to classify a drone.** One classification describes its physical flying layout (multirotor, fixed-wing, helicopter or hybrid VTOL). Another describes how it is used or piloted (FPV racing, photography, mapping, inspection, and so on).
 
@@ -1008,7 +1007,7 @@
 
 *The diagrams are simplified top/side layout symbols, not construction drawings.*
 
-### 3️⃣ Tricopter
+### Tricopter
 
 A tricopter has three motor-and-propeller units, usually arranged around a three-arm frame.
 
@@ -1016,7 +1015,7 @@ A tricopter has three motor-and-propeller units, usually arranged around a three
 - The layout can be mechanically more specialised than a basic quadcopter.
 - Tricopters are less common in beginner drone kits than quadcopters, but they are useful for understanding that multirotors do not all have four motors.
 
-### 8️⃣ Octocopter
+### Octocopter
 
 An octocopter has eight motors and propellers.
 
@@ -1024,14 +1023,14 @@ An octocopter has eight motors and propellers.
 - It is usually larger, heavier and more complex than a quadcopter.
 - The extra motors and ESC channels also increase cost and power-system requirements.
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 ---
 
 <a id="d1"></a>
-## 4️⃣ Quadcopter
+## Quadcopter
 
-### 📖 What you need to know
+### What you need to know
 
 > **A quadcopter has four motors, commonly placed at the ends of four arms.**
 
@@ -1040,7 +1039,7 @@ An octocopter has eight motors and propellers.
 - Many educational, photography and FPV aircraft use this layout because it offers a practical balance of simplicity, control and parts availability.
 - A quadcopter is a type of multirotor, not a separate category from multirotors.
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-drones).*
 
@@ -1079,15 +1078,15 @@ An octocopter has eight motors and propellers.
 - **C.** Six
 - **D.** Two
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="d2"></a>
-## 6️⃣ Hexacopter
+## Hexacopter
 
-### 📖 What you need to know
+### What you need to know
 
 > **A hexacopter has six motors and six propellers, often arranged around a six-arm frame.**
 
@@ -1096,7 +1095,7 @@ An octocopter has eight motors and propellers.
 - A hexacopter's flight controller and ESC arrangement must support six independently controlled motors.
 - Six motors do not automatically guarantee that it can keep flying after a failure; that depends on the design and control system.
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-drones).*
 
@@ -1135,15 +1134,15 @@ An octocopter has eight motors and propellers.
 - **C.** Only if it has FPV goggles
 - **D.** Yes, without a flight controller
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="d3"></a>
-## 🛫 Hybrid VTOL drones
+## Hybrid VTOL drones
 
-### 📖 What you need to know
+### What you need to know
 
 > **VTOL means vertical take-off and landing.**
 
@@ -1153,7 +1152,7 @@ An octocopter has eight motors and propellers.
 - This combination can be useful where a runway is unavailable but a large survey area must be covered.
 - The design and transition between flight modes are more complex than a basic multirotor.
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-drones).*
 
@@ -1192,15 +1191,15 @@ An octocopter has eight motors and propellers.
 - **C.** VTOL means video transmitter only
 - **D.** Fixed-wing aircraft always hover
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="d4"></a>
-## 🥽 FPV drones: what FPV actually means
+## FPV drones: what FPV actually means
 
-### 📖 What you need to know
+### What you need to know
 
 > **FPV means first-person view.**
 
@@ -1210,7 +1209,7 @@ An octocopter has eight motors and propellers.
 - Many FPV drones are quadcopters, but FPV equipment can also be fitted to other aircraft.
 - The RC control link and video link are separate systems, even when both are used during the same flight.
 
-### ✍️ Check Yourself
+### Check Yourself
 
 *Try all five without looking back, then check the [answer key](#answers-drones).*
 
@@ -1249,14 +1248,14 @@ An octocopter has eight motors and propellers.
 - **C.** VTX controls motor current directly
 - **D.** The receiver creates the camera image
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 
 ---
 
 <a id="answers-topics"></a>
 
-## ✅ Answer key
+## Answer key
 
 > *Check your answers only after attempting all five questions in a topic.*
 
@@ -1281,7 +1280,7 @@ An octocopter has eight motors and propellers.
 
 <a id="answers-drones"></a>
 
-## ✅ Answer key: Drone types
+## Answer key: Drone types
 
 > *Answers for the additional drone-types practice section.*
 
@@ -1292,13 +1291,13 @@ An octocopter has eight motors and propellers.
 | 3. Hybrid VTOL drones | A | A | A | A | A |
 | 4. FPV drones: what FPV actually means | A | A | A | A | A |
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 ---
 
 <a id="glossary"></a>
 
-## 📚 Quick glossary
+## Quick glossary
 
 | Term | Meaning |
 |---|---|
@@ -1320,38 +1319,6 @@ An octocopter has eight motors and propellers.
 | **RTL** | Return to Launch. |
 | **VTX** | Video transmitter. |
 
-[⬆️ Back to contents](#contents)
+[Back to contents](#contents)
 
 ---
-
-<a id="scoreboard"></a>
-
-## 📝 Your scoreboard
-
-> *Just for you: copy this table, fill in your score for each topic (0 to 5) and read again the topics where you scored low. This is not the official score.*
-
-| Topic | Score (0 to 5) |
-|---|:-:|
-| 🚁 1. Drone anatomy: the big picture | __ / 5 |
-| 🧠 2. Flight controller (FC) | __ / 5 |
-| ⚡ 3. Electronic speed controller (ESC) | __ / 5 |
-| 🌀 4. Brushless motors and KV | __ / 5 |
-| 💨 5. Propellers and thrust | __ / 5 |
-| 🏗️ 6. Frame and frame size | __ / 5 |
-| 🔋 7. LiPo batteries and cell count | __ / 5 |
-| 🔌 8. Power distribution and BEC | __ / 5 |
-| 📡 9. RC transmitter and receiver | __ / 5 |
-| 🛰️ 10. GPS and magnetometer | __ / 5 |
-| 📹 11. Video transmitter (VTX) and FPV | __ / 5 |
-| 🦾 12. Servos | __ / 5 |
-| 🔗 13. Connectors and wiring: XT60 | __ / 5 |
-| 🎛️ 14. PID control and stabilization | __ / 5 |
-| 🗺️ 15. ArduPilot and Mission Planner | __ / 5 |
-| 🛠️ 16. System integration and troubleshooting | __ / 5 |
-| 4️⃣ Drone types: Quadcopter | __ / 5 |
-| 6️⃣ Drone types: Hexacopter | __ / 5 |
-| 🛫 Drone types: Hybrid VTOL drones | __ / 5 |
-| 🥽 Drone types: FPV drones: what FPV actually means | __ / 5 |
-| **Total** | **__ / 100** |
-
-[⬆️ Back to contents](#contents)
