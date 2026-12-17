@@ -61,38 +61,38 @@
 
 **Q1. What is thrust?**
 
-- **A.** A force produced by accelerating air
-- **B.** Battery capacity
-- **C.** A radio channel
+- **A.** Battery capacity
+- **B.** A radio channel
+- **C.** A force produced by accelerating air
 - **D.** Frame material
 
 **Q2. Which part provides the structure for mounting components?**
 
-- **A.** Frame
-- **B.** Receiver
-- **C.** VTX
-- **D.** GPS
+- **A.** GPS
+- **B.** Frame
+- **C.** Receiver
+- **D.** VTX
 
 **Q3. Which component is the system's main electrical energy source?**
 
-- **A.** Battery
-- **B.** Propeller
-- **C.** Compass
-- **D.** Servo horn
+- **A.** Propeller
+- **B.** Battery
+- **C.** Servo horn
+- **D.** Compass
 
 **Q4. Which pair is correctly matched?**
 
-- **A.** ESC—controls motor power
-- **B.** GPS—creates thrust
-- **C.** Receiver—holds motors
-- **D.** Propeller—stores energy
+- **A.** GPS—creates thrust
+- **B.** Propeller—stores energy
+- **C.** ESC—controls motor power
+- **D.** Receiver—holds motors
 
 **Q5. Why must drone components be compatible?**
 
-- **A.** They exchange power, signals and mechanical loads
-- **B.** They must all be the same colour
-- **C.** It only affects appearance
-- **D.** It makes the drone lighter automatically
+- **A.** It makes the drone lighter automatically
+- **B.** They exchange power, signals and mechanical loads
+- **C.** They must all be the same colour
+- **D.** It only affects appearance
 
 [Back to contents](#contents)
 
@@ -123,38 +123,38 @@
 
 **Q1. Which unit combines sensor readings and pilot commands to control the aircraft?**
 
-- **A.** Flight controller
-- **B.** XT60
-- **C.** Propeller
-- **D.** Frame
+- **A.** XT60
+- **B.** Frame
+- **C.** Flight controller
+- **D.** Propeller
 
 **Q2. Why should the FC be mounted securely?**
 
 - **A.** Vibration and movement can affect sensor readings
-- **B.** It increases battery capacity
-- **C.** It changes motor KV
-- **D.** It improves video resolution
+- **B.** It improves video resolution
+- **C.** It increases battery capacity
+- **D.** It changes motor KV
 
 **Q3. What is firmware?**
 
-- **A.** Software that runs on the controller
-- **B.** A motor winding
-- **C.** A battery cell
-- **D.** A connector
+- **A.** A motor winding
+- **B.** Software that runs on the controller
+- **C.** A connector
+- **D.** A battery cell
 
 **Q4. Which sensor measures rotational rate?**
 
 - **A.** Gyroscope
-- **B.** GPS
-- **C.** BEC
-- **D.** VTX
+- **B.** VTX
+- **C.** GPS
+- **D.** BEC
 
 **Q5. Which statement is correct?**
 
-- **A.** The FC coordinates; ESCs drive motors
-- **B.** The FC stores thrust
+- **A.** The FC stores thrust
+- **B.** The FC transmits FPV video
 - **C.** The FC is the frame
-- **D.** The FC transmits FPV video
+- **D.** The FC coordinates; ESCs drive motors
 
 [Back to contents](#contents)
 
@@ -182,24 +182,24 @@
 
 **Q1. What does an ESC control?**
 
-- **A.** Electrical power delivered to a motor
-- **B.** GPS coordinates
+- **A.** Video display
+- **B.** Electrical power delivered to a motor
 - **C.** Frame size
-- **D.** Video display
+- **D.** GPS coordinates
 
 **Q2. A 4-in-1 ESC usually contains:**
 
 - **A.** Four independent ESC channels
 - **B.** Four batteries
-- **C.** Four GPS units
-- **D.** Four cameras
+- **C.** Four cameras
+- **D.** Four GPS units
 
 **Q3. An ESC with an inadequate current rating may:**
 
-- **A.** Overheat or fail
-- **B.** Increase GPS accuracy
-- **C.** Change frame size
-- **D.** Act as a transmitter
+- **A.** Change frame size
+- **B.** Act as a transmitter
+- **C.** Overheat or fail
+- **D.** Increase GPS accuracy
 
 **Q4. Who normally sends motor commands to the ESC?**
 
@@ -210,10 +210,10 @@
 
 **Q5. Why is ESC cooling important?**
 
-- **A.** Electrical losses create heat
-- **B.** It changes radio channels
-- **C.** It calibrates GPS
-- **D.** It changes propeller pitch
+- **A.** It changes propeller pitch
+- **B.** It calibrates GPS
+- **C.** It changes radio channels
+- **D.** Electrical losses create heat
 
 [Back to contents](#contents)
 
@@ -241,38 +241,38 @@
 
 **Q1. Which part of a typical brushless motor rotates?**
 
-- **A.** Rotor
-- **B.** Frame
-- **C.** BEC
-- **D.** Receiver
+- **A.** BEC
+- **B.** Rotor
+- **C.** Receiver
+- **D.** Frame
 
 **Q2. KV is approximately:**
 
-- **A.** No-load RPM per volt
-- **B.** Battery capacity
-- **C.** Current in amps
-- **D.** Propeller diameter
+- **A.** Propeller diameter
+- **B.** Current in amps
+- **C.** Battery capacity
+- **D.** No-load RPM per volt
 
 **Q3. Why may actual RPM differ from KV multiplied by voltage?**
 
-- **A.** Propeller load and electrical limits affect speed
+- **A.** Receiver changes the KV label
 - **B.** GPS blocks the motor
-- **C.** Receiver changes the KV label
-- **D.** Frame colour changes voltage
+- **C.** Frame colour changes voltage
+- **D.** Propeller load and electrical limits affect speed
 
 **Q4. Which unit performs electronic switching for a brushless motor?**
 
-- **A.** ESC
+- **A.** Servo horn
 - **B.** GPS
-- **C.** Servo horn
+- **C.** ESC
 - **D.** Frame
 
 **Q5. Before selecting a motor, check:**
 
-- **A.** Recommended propeller, voltage and ESC compatibility
-- **B.** Only its colour
-- **C.** Only its brand logo
-- **D.** The number of stickers
+- **A.** Only its brand logo
+- **B.** The number of stickers
+- **C.** Only its colour
+- **D.** Recommended propeller, voltage and ESC compatibility
 
 [Back to contents](#contents)
 
@@ -300,38 +300,38 @@
 
 **Q1. What does propeller pitch broadly describe?**
 
-- **A.** The theoretical advance per revolution
+- **A.** Frame diagonal
 - **B.** Battery voltage
-- **C.** Frame diagonal
-- **D.** Radio range
+- **C.** Radio range
+- **D.** The theoretical advance per revolution
 
 **Q2. Why must propeller direction match motor direction?**
 
-- **A.** Blade shape is designed for a particular rotation
-- **B.** It changes GPS position
-- **C.** It sets cell count
+- **A.** It changes GPS position
+- **B.** It sets cell count
+- **C.** Blade shape is designed for a particular rotation
 - **D.** It controls video frequency
 
 **Q3. What can an oversized propeller do to a motor system?**
 
-- **A.** Increase load and current demand
-- **B.** Improve compass calibration
-- **C.** Reduce frame diagonal
+- **A.** Improve compass calibration
+- **B.** Reduce frame diagonal
+- **C.** Increase load and current demand
 - **D.** Change receiver protocol
 
 **Q4. Thrust is:**
 
 - **A.** A force produced by accelerating air
-- **B.** Battery capacity
-- **C.** Radio frequency
-- **D.** A frame material
+- **B.** Radio frequency
+- **C.** A frame material
+- **D.** Battery capacity
 
 **Q5. Why replace a damaged propeller?**
 
 - **A.** It may cause vibration and unreliable thrust
 - **B.** It improves GPS
-- **C.** It increases radio range
-- **D.** It changes motor KV
+- **C.** It changes motor KV
+- **D.** It increases radio range
 
 [Back to contents](#contents)
 
@@ -361,38 +361,38 @@
 
 **Q1. The frame mainly:**
 
-- **A.** Supports and mounts components
+- **A.** Transmits video
 - **B.** Calculates heading
-- **C.** Transmits video
-- **D.** Regulates voltage
+- **C.** Regulates voltage
+- **D.** Supports and mounts components
 
 **Q2. A diagonal motor-to-motor measurement is taken:**
 
-- **A.** Between opposite motor centres
+- **A.** Around the battery
 - **B.** Across one propeller blade
-- **C.** Around the battery
-- **D.** From GPS to connector
+- **C.** From GPS to connector
+- **D.** Between opposite motor centres
 
 **Q3. Why does frame stiffness matter?**
 
-- **A.** Flex can affect alignment and vibration
-- **B.** It sets radio language
-- **C.** It changes cell count
-- **D.** It replaces ESCs
+- **A.** It replaces ESCs
+- **B.** Flex can affect alignment and vibration
+- **C.** It sets radio language
+- **D.** It changes cell count
 
 **Q4. Payload means:**
 
-- **A.** An item carried by the drone
-- **B.** Motor winding
-- **C.** Compass setting
-- **D.** Video frequency
+- **A.** Motor winding
+- **B.** Compass setting
+- **C.** Video frequency
+- **D.** An item carried by the drone
 
 **Q5. What should be checked when choosing a frame?**
 
 - **A.** Motor spacing and propeller clearance
-- **B.** Only colour
+- **B.** Sticker count
 - **C.** Phone model
-- **D.** Sticker count
+- **D.** Only colour
 
 [Back to contents](#contents)
 
@@ -421,17 +421,17 @@
 
 **Q1. In a 3S pack, 3 means:**
 
-- **A.** Three cells in series
-- **B.** Three motors
-- **C.** Three amp-hours
+- **A.** Three amp-hours
+- **B.** Three cells in series
+- **C.** Three motors
 - **D.** Three propeller blades
 
 **Q2. Approximate nominal voltage of a 4S LiPo?**
 
-- **A.** 14.8 V
-- **B.** 4.2 V
-- **C.** 3.7 V
-- **D.** 24 V
+- **A.** 24 V
+- **B.** 3.7 V
+- **C.** 4.2 V
+- **D.** 14.8 V
 
 **Q3. Battery capacity is commonly measured in:**
 
@@ -443,16 +443,16 @@
 **Q4. Balance charging helps:**
 
 - **A.** Keep individual cell voltages balanced
-- **B.** Increase frame size
-- **C.** Calibrate GPS
-- **D.** Set motor rotation
+- **B.** Set motor rotation
+- **C.** Increase frame size
+- **D.** Calibrate GPS
 
 **Q5. What should you do with a visibly damaged LiPo?**
 
-- **A.** Stop using it and follow approved safety procedures
+- **A.** Puncture it
 - **B.** Charge it unattended
-- **C.** Puncture it
-- **D.** Short its terminals
+- **C.** Short its terminals
+- **D.** Stop using it and follow approved safety procedures
 
 [Back to contents](#contents)
 
@@ -480,38 +480,38 @@
 
 **Q1. What is a BEC used for?**
 
-- **A.** Supplying regulated lower voltage to electronics
-- **B.** Generating GPS coordinates
-- **C.** Spinning propellers directly
-- **D.** Storing flight logs
+- **A.** Storing flight logs
+- **B.** Supplying regulated lower voltage to electronics
+- **C.** Generating GPS coordinates
+- **D.** Spinning propellers directly
 
 **Q2. Which BEC specification is important?**
 
 - **A.** Correct output voltage and sufficient current
-- **B.** Frame diagonal only
+- **B.** Propeller pitch only
 - **C.** Motor KV only
-- **D.** Propeller pitch only
+- **D.** Frame diagonal only
 
 **Q3. A PDB mainly:**
 
-- **A.** Routes battery power
-- **B.** Measures heading
-- **C.** Receives pilot commands
-- **D.** Creates thrust
+- **A.** Receives pilot commands
+- **B.** Creates thrust
+- **C.** Measures heading
+- **D.** Routes battery power
 
 **Q4. Why plan high-current wiring carefully?**
 
-- **A.** Resistance can cause voltage drop and heat
-- **B.** It changes FC colour
-- **C.** It improves satellite visibility
-- **D.** It changes motor poles
+- **A.** It changes FC colour
+- **B.** Resistance can cause voltage drop and heat
+- **C.** It changes motor poles
+- **D.** It improves satellite visibility
 
 **Q5. Current is measured in:**
 
-- **A.** Amperes
-- **B.** Volts
-- **C.** Ohms
-- **D.** RPM
+- **A.** Ohms
+- **B.** RPM
+- **C.** Volts
+- **D.** Amperes
 
 [Back to contents](#contents)
 
@@ -540,38 +540,38 @@
 
 **Q1. Which device is held by the pilot?**
 
-- **A.** Transmitter
-- **B.** ESC
-- **C.** Flight controller
-- **D.** Power module
+- **A.** ESC
+- **B.** Flight controller
+- **C.** Power module
+- **D.** Transmitter
 
 **Q2. The receiver mainly:**
 
-- **A.** Receives radio commands and passes them onward
-- **B.** Generates thrust
-- **C.** Measures capacity
-- **D.** Supports motor arms
+- **A.** Generates thrust
+- **B.** Supports motor arms
+- **C.** Receives radio commands and passes them onward
+- **D.** Measures capacity
 
 **Q3. Binding usually means:**
 
-- **A.** Pairing transmitter and receiver
-- **B.** Attaching propellers
-- **C.** Charging LiPo
-- **D.** Calibrating compass
+- **A.** Attaching propellers
+- **B.** Pairing transmitter and receiver
+- **C.** Calibrating compass
+- **D.** Charging LiPo
 
 **Q4. A failsafe defines:**
 
-- **A.** A safe response to loss of control link
-- **B.** Motor KV
+- **A.** Battery chemistry
+- **B.** A safe response to loss of control link
 - **C.** Frame weight
-- **D.** Battery chemistry
+- **D.** Motor KV
 
 **Q5. Common multirotor control axes are:**
 
-- **A.** Roll, pitch and yaw
+- **A.** CW, CCW and pitch
 - **B.** Voltage, current and capacity
-- **C.** North, south and altitude
-- **D.** CW, CCW and pitch
+- **C.** Roll, pitch and yaw
+- **D.** North, south and altitude
 
 [Back to contents](#contents)
 
@@ -599,36 +599,36 @@
 
 **Q1. Which sensor estimates satellite-based position?**
 
-- **A.** GPS/GNSS
-- **B.** Magnetometer
-- **C.** ESC
-- **D.** BEC
+- **A.** ESC
+- **B.** BEC
+- **C.** Magnetometer
+- **D.** GPS/GNSS
 
 **Q2. A magnetometer helps determine:**
 
-- **A.** Heading relative to Earth's magnetic field
-- **B.** Battery capacity
-- **C.** Motor current rating
-- **D.** Propeller diameter
+- **A.** Battery capacity
+- **B.** Propeller diameter
+- **C.** Heading relative to Earth's magnetic field
+- **D.** Motor current rating
 
 **Q3. What can disturb a compass?**
 
-- **A.** Magnetic materials and electrical currents nearby
+- **A.** Propeller lift
 - **B.** Four frame arms
 - **C.** Receiver channels
-- **D.** Propeller lift
+- **D.** Magnetic materials and electrical currents nearby
 
 **Q4. RTL commonly means:**
 
-- **A.** Return to Launch
+- **A.** Radio Transmission Link
 - **B.** Rotate Thrust Left
-- **C.** Radio Transmission Link
-- **D.** Regulated Throttle Level
+- **C.** Regulated Throttle Level
+- **D.** Return to Launch
 
 **Q5. GPS alone does not directly tell the drone:**
 
-- **A.** Its nose direction while stationary
-- **B.** Its position estimate
+- **A.** Its position estimate
+- **B.** Its nose direction while stationary
 - **C.** Its speed estimate
 - **D.** Satellite navigation data
 
@@ -657,38 +657,38 @@
 
 **Q1. VTX stands for:**
 
-- **A.** Video transmitter
-- **B.** Voltage transfer exchange
-- **C.** Variable thrust axis
-- **D.** Visual tracking X-sensor
+- **A.** Variable thrust axis
+- **B.** Video transmitter
+- **C.** Visual tracking X-sensor
+- **D.** Voltage transfer exchange
 
 **Q2. Pilot stick commands are primarily carried by:**
 
-- **A.** RC control link
+- **A.** Camera lens
 - **B.** VTX
-- **C.** Camera lens
-- **D.** GPS antenna
+- **C.** GPS antenna
+- **D.** RC control link
 
 **Q3. FPV goggles display:**
 
-- **A.** Live camera view
-- **B.** Battery voltage regulation
-- **C.** ESC current rating
-- **D.** Motor KV
+- **A.** ESC current rating
+- **B.** Live camera view
+- **C.** Motor KV
+- **D.** Battery voltage regulation
 
 **Q4. Why use the correct VTX antenna?**
 
-- **A.** The radio system is designed for a specified antenna
+- **A.** It changes camera focus
 - **B.** It calibrates accelerometers
-- **C.** It charges batteries
-- **D.** It changes camera focus
+- **C.** The radio system is designed for a specified antenna
+- **D.** It charges batteries
 
 **Q5. Which video path is correct?**
 
 - **A.** Camera  VTX  video receiver/display
-- **B.** GPS  propeller  transmitter
-- **C.** ESC  compass  camera
-- **D.** BEC  frame  satellite
+- **B.** BEC  frame  satellite
+- **C.** GPS  propeller  transmitter
+- **D.** ESC  compass  camera
 
 [Back to contents](#contents)
 
@@ -715,38 +715,38 @@
 
 **Q1. A positional servo is designed to:**
 
-- **A.** Move to a commanded position
-- **B.** Generate main drone thrust
-- **C.** Receive satellites
-- **D.** Transmit FPV video
+- **A.** Receive satellites
+- **B.** Move to a commanded position
+- **C.** Transmit FPV video
+- **D.** Generate main drone thrust
 
 **Q2. The servo horn is:**
 
 - **A.** The arm attached to the servo output shaft
-- **B.** GPS antenna
-- **C.** ESC heat sink
+- **B.** ESC heat sink
+- **C.** GPS antenna
 - **D.** Battery terminal
 
 **Q3. Why check servo supply requirements?**
 
-- **A.** Voltage and current must suit the servo
-- **B.** It sets frame diagonal
-- **C.** It changes compass heading
-- **D.** It determines radio protocol
+- **A.** It changes compass heading
+- **B.** It determines radio protocol
+- **C.** Voltage and current must suit the servo
+- **D.** It sets frame diagonal
 
 **Q4. A servo may be used for:**
 
-- **A.** Moving a fixed-wing control surface
-- **B.** Spinning a multirotor propeller as its main motor
-- **C.** Measuring cell voltage
-- **D.** Receiving satellites
+- **A.** Spinning a multirotor propeller as its main motor
+- **B.** Receiving satellites
+- **C.** Moving a fixed-wing control surface
+- **D.** Measuring cell voltage
 
 **Q5. A positional servo differs from a typical propulsion motor because it:**
 
 - **A.** Uses feedback to move toward a target position
 - **B.** Always creates more thrust
-- **C.** Contains a LiPo pack
-- **D.** Is part of the frame
+- **C.** Is part of the frame
+- **D.** Contains a LiPo pack
 
 [Back to contents](#contents)
 
@@ -776,38 +776,38 @@
 
 **Q1. An XT60 is mainly used for:**
 
-- **A.** A DC power connection
-- **B.** GPS data only
-- **C.** Video display
-- **D.** Motor mounting
+- **A.** Motor mounting
+- **B.** Video display
+- **C.** A DC power connection
+- **D.** GPS data only
 
 **Q2. What must be checked before connecting a battery?**
 
-- **A.** Polarity and connector condition
+- **A.** Frame brand
 - **B.** Propeller colour
-- **C.** Map zoom
-- **D.** Frame brand
+- **C.** Polarity and connector condition
+- **D.** Map zoom
 
 **Q3. Why can long, thin high-current wires be undesirable?**
 
-- **A.** More resistance can cause voltage drop and heating
+- **A.** They calibrate compass
 - **B.** They always improve delivery
 - **C.** They increase cell count
-- **D.** They calibrate compass
+- **D.** More resistance can cause voltage drop and heating
 
 **Q4. Resistance is measured in:**
 
-- **A.** Ohms
-- **B.** Amperes
+- **A.** Amperes
+- **B.** Hertz
 - **C.** Volts
-- **D.** Hertz
+- **D.** Ohms
 
 **Q5. A good solder joint should be:**
 
-- **A.** Secure and electrically sound
-- **B.** Loose
-- **C.** Dirty
-- **D.** Reverse polarity
+- **A.** Loose
+- **B.** Reverse polarity
+- **C.** Secure and electrically sound
+- **D.** Dirty
 
 [Back to contents](#contents)
 
@@ -838,17 +838,17 @@
 
 **Q1. Control error is generally:**
 
-- **A.** Target minus measured value
-- **B.** Voltage times current
-- **C.** RPM divided by KV
-- **D.** Frame size minus pitch
+- **A.** Voltage times current
+- **B.** Target minus measured value
+- **C.** Frame size minus pitch
+- **D.** RPM divided by KV
 
 **Q2. Which term responds to present error?**
 
 - **A.** Proportional
-- **B.** Integral
+- **B.** GPS
 - **C.** Derivative
-- **D.** GPS
+- **D.** Integral
 
 **Q3. Which term considers accumulated error?**
 
@@ -859,10 +859,10 @@
 
 **Q4. Which term responds to rate of change of error?**
 
-- **A.** Derivative
-- **B.** Integral
-- **C.** Proportional
-- **D.** VTX
+- **A.** VTX
+- **B.** Derivative
+- **C.** Integral
+- **D.** Proportional
 
 **Q5. Repeated back-and-forth wobbling is:**
 
@@ -897,37 +897,37 @@
 **Q1. Mission Planner is commonly used to:**
 
 - **A.** Configure and monitor an ArduPilot vehicle
-- **B.** Generate thrust
-- **C.** Replace FC hardware
-- **D.** Charge LiPo cells
+- **B.** Replace FC hardware
+- **C.** Charge LiPo cells
+- **D.** Generate thrust
 
 **Q2. Telemetry is:**
 
-- **A.** Data exchanged between vehicle and ground station
-- **B.** A propeller type
-- **C.** Frame material
-- **D.** Battery connector
+- **A.** Frame material
+- **B.** Battery connector
+- **C.** Data exchanged between vehicle and ground station
+- **D.** A propeller type
 
 **Q3. Which statement is correct?**
 
-- **A.** ArduPilot is autopilot software; Mission Planner is a GCS application
-- **B.** Mission Planner is a motor
-- **C.** ArduPilot is a battery
-- **D.** Both are propellers
+- **A.** Both are propellers
+- **B.** ArduPilot is a battery
+- **C.** ArduPilot is autopilot software; Mission Planner is a GCS application
+- **D.** Mission Planner is a motor
 
 **Q4. Why select the correct vehicle type in setup?**
 
-- **A.** The autopilot needs the correct vehicle configuration
-- **B.** It changes battery chemistry
+- **A.** It changes battery chemistry
+- **B.** The autopilot needs the correct vehicle configuration
 - **C.** It sets map colour
 - **D.** It increases radio frequency
 
 **Q5. A ground-control station is:**
 
-- **A.** A computer application communicating with the vehicle
+- **A.** A power plug
 - **B.** A motor on an arm
-- **C.** A sensor in a propeller
-- **D.** A power plug
+- **C.** A computer application communicating with the vehicle
+- **D.** A sensor in a propeller
 
 [Back to contents](#contents)
 
@@ -956,37 +956,37 @@
 
 **Q1. Why does motor order matter to an FC?**
 
-- **A.** It must map each output to the correct physical motor
-- **B.** It determines battery brand
+- **A.** It sets propeller colour
+- **B.** It must map each output to the correct physical motor
 - **C.** It changes VTX channel
-- **D.** It sets propeller colour
+- **D.** It determines battery brand
 
 **Q2. An incorrectly matched propeller and motor direction may cause:**
 
-- **A.** Incorrect or inefficient thrust
-- **B.** Automatic GPS correction
-- **C.** A 4S battery
-- **D.** Receiver-to-transmitter conversion
+- **A.** Receiver-to-transmitter conversion
+- **B.** A 4S battery
+- **C.** Incorrect or inefficient thrust
+- **D.** Automatic GPS correction
 
 **Q3. A good troubleshooting habit is to:**
 
 - **A.** Change one suspected cause at a time and record results
-- **B.** Change every setting at once
-- **C.** Ignore wiring diagrams
+- **B.** Ignore wiring diagrams
+- **C.** Change every setting at once
 - **D.** Test near people
 
 **Q4. A conventional six-motor setup normally needs how many independently controlled ESC channels?**
 
 - **A.** Six
-- **B.** Two
+- **B.** One
 - **C.** Four
-- **D.** One
+- **D.** Two
 
 **Q5. Why remove propellers for many bench checks?**
 
-- **A.** To reduce risk of accidental thrust
+- **A.** To change motor KV
 - **B.** To improve GPS reception
-- **C.** To change motor KV
+- **C.** To reduce risk of accidental thrust
 - **D.** To charge receiver
 
 [Back to contents](#contents)
@@ -1045,38 +1045,38 @@ An octocopter has eight motors and propellers.
 
 **Q1. How many motors does a quadcopter have?**
 
-- **A.** Four
-- **B.** Three
-- **C.** Six
+- **A.** Three
+- **B.** Six
+- **C.** Four
 - **D.** Eight
 
 **Q2. A quadcopter is best described as:**
 
-- **A.** A type of multirotor
-- **B.** A fixed-wing aircraft
+- **A.** A fixed-wing aircraft
+- **B.** A type of multirotor
 - **C.** A single-rotor helicopter
 - **D.** An airship
 
 **Q3. What does the flight controller coordinate?**
 
 - **A.** The four motor commands and sensor-based stabilization
-- **B.** Only the camera zoom
-- **C.** Only the battery charging
+- **B.** Only the battery charging
+- **C.** Only the camera zoom
 - **D.** The colour of the frame
 
 **Q4. Which layout is common in beginner drone education?**
 
-- **A.** Quadcopter
-- **B.** Eight-wing glider
-- **C.** Airship
-- **D.** Hot-air balloon
+- **A.** Hot-air balloon
+- **B.** Airship
+- **C.** Eight-wing glider
+- **D.** Quadcopter
 
 **Q5. The word “quad” refers to:**
 
 - **A.** Four
-- **B.** Three
+- **B.** Two
 - **C.** Six
-- **D.** Two
+- **D.** Three
 
 [Back to contents](#contents)
 
@@ -1101,36 +1101,36 @@ An octocopter has eight motors and propellers.
 
 **Q1. How many motors does a hexacopter have?**
 
-- **A.** Six
-- **B.** Four
-- **C.** Three
-- **D.** Eight
+- **A.** Three
+- **B.** Eight
+- **C.** Four
+- **D.** Six
 
 **Q2. What is one possible advantage of a hexacopter design?**
 
-- **A.** More available lift capacity in a suitably designed aircraft
+- **A.** It never needs a battery
 - **B.** It needs no ESCs
-- **C.** It never needs a battery
+- **C.** More available lift capacity in a suitably designed aircraft
 - **D.** It cannot experience motor failure
 
 **Q3. What is a likely trade-off of adding more motors?**
 
-- **A.** More weight, wiring and complexity
+- **A.** No power consumption
 - **B.** No need for a flight controller
-- **C.** Lower component count
-- **D.** No power consumption
+- **C.** More weight, wiring and complexity
+- **D.** Lower component count
 
 **Q4. A conventional hexacopter needs how many independently controlled motor outputs?**
 
-- **A.** Six
-- **B.** Four
-- **C.** Two
+- **A.** Two
+- **B.** Six
+- **C.** Four
 - **D.** One
 
 **Q5. Does having six motors guarantee safe continued flight after one motor fails?**
 
-- **A.** No; it depends on design and control capability
-- **B.** Yes, in every hexacopter
+- **A.** Yes, in every hexacopter
+- **B.** No; it depends on design and control capability
 - **C.** Only if it has FPV goggles
 - **D.** Yes, without a flight controller
 
@@ -1158,38 +1158,38 @@ An octocopter has eight motors and propellers.
 
 **Q1. VTOL stands for:**
 
-- **A.** Vertical take-off and landing
+- **A.** Vertical transmission operating link
 - **B.** Variable thrust output level
 - **C.** Visual tracking of location
-- **D.** Vertical transmission operating link
+- **D.** Vertical take-off and landing
 
 **Q2. A hybrid VTOL combines:**
 
-- **A.** Vertical lift with fixed-wing forward flight
-- **B.** A balloon and a submarine
+- **A.** A balloon and a submarine
+- **B.** A glider with no control system
 - **C.** Only a camera and a battery
-- **D.** A glider with no control system
+- **D.** Vertical lift with fixed-wing forward flight
 
 **Q3. Why can hybrid VTOL be useful?**
 
 - **A.** It can take off vertically and then cruise using wings
-- **B.** It never needs energy
+- **B.** It is always simpler than a quad
 - **C.** It can fly without control surfaces or motors
-- **D.** It is always simpler than a quad
+- **D.** It never needs energy
 
 **Q4. What is one challenge of hybrid VTOL designs?**
 
 - **A.** Managing the transition between vertical and forward flight
-- **B.** Having no way to lift off
-- **C.** Not being able to carry sensors
-- **D.** Having no wings
+- **B.** Having no wings
+- **C.** Having no way to lift off
+- **D.** Not being able to carry sensors
 
 **Q5. Which statement is correct?**
 
-- **A.** Hybrid VTOL designs combine features of multirotors and fixed-wing aircraft
-- **B.** Every quadcopter is a hybrid VTOL
+- **A.** Fixed-wing aircraft always hover
+- **B.** Hybrid VTOL designs combine features of multirotors and fixed-wing aircraft
 - **C.** VTOL means video transmitter only
-- **D.** Fixed-wing aircraft always hover
+- **D.** Every quadcopter is a hybrid VTOL
 
 [Back to contents](#contents)
 
@@ -1215,38 +1215,38 @@ An octocopter has eight motors and propellers.
 
 **Q1. FPV stands for:**
 
-- **A.** First-person view
-- **B.** Flight power voltage
-- **C.** Fixed propeller vehicle
-- **D.** Forward pitch variation
+- **A.** Flight power voltage
+- **B.** Forward pitch variation
+- **C.** First-person view
+- **D.** Fixed propeller vehicle
 
 **Q2. FPV describes mainly:**
 
-- **A.** The pilot's live camera-view system
-- **B.** The number of motors
-- **C.** The battery cell count
-- **D.** The frame material
+- **A.** The battery cell count
+- **B.** The pilot's live camera-view system
+- **C.** The frame material
+- **D.** The number of motors
 
 **Q3. Which component sends the aircraft camera feed?**
 
 - **A.** VTX
-- **B.** ESC
-- **C.** BEC
-- **D.** Compass
+- **B.** BEC
+- **C.** Compass
+- **D.** ESC
 
 **Q4. Can an FPV drone also be a quadcopter?**
 
 - **A.** Yes; the terms describe different aspects
-- **B.** No, FPV drones cannot have four motors
+- **B.** Only if it has fixed wings
 - **C.** Only if it has eight motors
-- **D.** Only if it has fixed wings
+- **D.** No, FPV drones cannot have four motors
 
 **Q5. Which statement distinguishes RC and video links?**
 
-- **A.** RC carries control commands; the video link carries camera images
-- **B.** Both always carry only battery power
-- **C.** VTX controls motor current directly
-- **D.** The receiver creates the camera image
+- **A.** VTX controls motor current directly
+- **B.** The receiver creates the camera image
+- **C.** Both always carry only battery power
+- **D.** RC carries control commands; the video link carries camera images
 
 [Back to contents](#contents)
 
@@ -1261,22 +1261,22 @@ An octocopter has eight motors and propellers.
 
 | Topic | Q1 | Q2 | Q3 | Q4 | Q5 |
 |---|:-:|:-:|:-:|:-:|:-:|
-| 1. Drone anatomy: the big picture | A | A | A | A | A |
-| 2. Flight controller (FC) | A | A | A | A | A |
-| 3. Electronic speed controller (ESC) | A | A | A | A | A |
-| 4. Brushless motors and KV | A | A | A | A | A |
-| 5. Propellers and thrust | A | A | A | A | A |
-| 6. Frame and frame size | A | A | A | A | A |
-| 7. LiPo batteries and cell count | A | A | A | A | A |
-| 8. Power distribution and BEC | A | A | A | A | A |
-| 9. RC transmitter and receiver | A | A | A | A | A |
-| 10. GPS and magnetometer | A | A | A | A | A |
-| 11. Video transmitter (VTX) and FPV | A | A | A | A | A |
-| 12. Servos | A | A | A | A | A |
-| 13. Connectors and wiring: XT60 | A | A | A | A | A |
-| 14. PID control and stabilization | A | A | A | A | A |
-| 15. ArduPilot and Mission Planner | A | A | A | A | A |
-| 16. System integration and troubleshooting | A | A | A | A | A |
+| 1. Drone anatomy: the big picture | C | B | B | C | B |
+| 2. Flight controller (FC) | C | A | B | A | D |
+| 3. Electronic speed controller (ESC) | B | A | C | A | D |
+| 4. Brushless motors and KV | B | D | D | C | D |
+| 5. Propellers and thrust | D | C | C | A | A |
+| 6. Frame and frame size | D | D | B | D | A |
+| 7. LiPo batteries and cell count | B | D | A | A | D |
+| 8. Power distribution and BEC | B | A | D | B | D |
+| 9. RC transmitter and receiver | D | C | B | B | C |
+| 10. GPS and magnetometer | D | C | D | D | B |
+| 11. Video transmitter (VTX) and FPV | B | D | B | C | A |
+| 12. Servos | B | A | C | C | A |
+| 13. Connectors and wiring: XT60 | C | C | D | D | C |
+| 14. PID control and stabilization | B | A | A | B | A |
+| 15. ArduPilot and Mission Planner | A | C | C | B | C |
+| 16. System integration and troubleshooting | B | C | A | A | C |
 
 <a id="answers-drones"></a>
 
@@ -1286,10 +1286,10 @@ An octocopter has eight motors and propellers.
 
 | Topic | Q1 | Q2 | Q3 | Q4 | Q5 |
 |---|:-:|:-:|:-:|:-:|:-:|
-| 1. Quadcopter | A | A | A | A | A |
-| 2. Hexacopter | A | A | A | A | A |
-| 3. Hybrid VTOL drones | A | A | A | A | A |
-| 4. FPV drones: what FPV actually means | A | A | A | A | A |
+| 1. Quadcopter | C | B | A | D | A |
+| 2. Hexacopter | D | C | C | B | B |
+| 3. Hybrid VTOL drones | D | D | A | A | B |
+| 4. FPV drones: what FPV actually means | C | B | A | A | D |
 
 [Back to contents](#contents)
 
