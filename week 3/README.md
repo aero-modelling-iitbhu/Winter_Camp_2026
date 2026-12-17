@@ -1,0 +1,8 @@
+# AMC Winter Camp 2026 · Week 3: Electronic Components
+
+| Document | Read it here | Original PDF |
+|---|---|---|
+| **Task 1**: Beginner Learning Handbook (drone electronics, with Check Yourself questions) | [task1_electronic_components_handbook.md](task1_electronic_components_handbook.md) | [PDF](AMC_Winter_Camp26_Week3_Task1_Handbook.pdf) |
+| **Task 2**: Runway theory (Arduino, IR sensors, LDR, LEDs, buzzer) | [task2_runway_theory.md](task2_runway_theory.md) | [PDF](AMC%20WEEK3_task2_theory.pdf) |
+
+The Markdown files have the same wording as the PDFs. The pictures are in the [images](images) folder.
